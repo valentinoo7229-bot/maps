@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #eef2f3;
+}
+
+header {
+  background: #007bff;
+  color: #fff;
+  padding: 20px 10px;
+  text-align: center;
+}
+
+.controls {
+  background: #fff;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.controls input {
+  padding: 8px;
+  margin: 5px;
+  width: 200px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.controls button {
+  padding: 8px 15px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background: #005fcc;
+}
+
+#map {
+  height: 80vh;
+  width: 100%;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #f8f9fa;
+  color: #333;
+}
+
+.route-box {
+  margin-top: 10px;
+}

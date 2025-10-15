@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API Maps Interaktif</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.css" />
+</head>
+<body>
+  <header>
+    <h1>🗺️ API Maps Interaktif</h1>
+    <p>Temukan lokasi, klik peta, dan buat rute perjalanan Anda!</p>
+  </header>
+
+  <div class="controls">
+    <input type="text" id="searchInput" placeholder="Cari lokasi...">
+    <button id="searchBtn">Cari</button>
+
+    <div class="route-box">
+      <input type="text" id="startInput" placeholder="Titik Awal">
+      <input type="text" id="endInput" placeholder="Titik Tujuan">
+      <button id="routeBtn">Tampilkan Rute</button>
+    </div>
+  </div>
+
+  <div id="map"></div>
+
+  <footer>
+    <p>Created by <b>Valen</b> | Powered by OpenStreetMap & Leaflet</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
